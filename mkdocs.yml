@@ -1,0 +1,20 @@
+site_name: The Object Worlds Laboratory
+site_description: Исследование объектных моделей Windows COM и Linux D-Bus
+site_author: Laboratory Team
+
+theme:
+  name: material
+  language: ru
+
+nav:
+  - Главная: index.md
+  - Исследования:
+      - Windows COM: windows-com.md
+      - Linux D-Bus: linux-dbus.md
+      - Лабораторный журнал: journal.md
+
+markdown_extensions:
+  - admonition
+  - tables
+  - toc:
+      permalink: true
